@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angka Kematian Ibu - Platform Edukasi Interaktif 🤰</title>
+    <style>
+        /* Styling dasar untuk desain menarik dengan warna pink lucu */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #FFF5F5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            background-color: #FF69B4;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        header h1::before,
+        header h1::after {
+            content: '🤰';
+            margin: 0 10px;
+        }
+        
+        nav {
+            background-color: #FFC0CB;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.2em;
+            padding: 10px 20px;
+            border-radius: 20px;
+            background-color: #FF69B4;
+        }
+        
+        nav a:hover {
+            background-color: #FF1493;
+        }
+        
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        section h2 {
+            color: #FF69B4;
+            font-size: 1.8em;
+            border-bottom: 2px solid #FFC0CB;
+            padding-bottom: 10px;
+        }
+        
+        section p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        
+        form {
+            margin-top: 20px;
+        }
+        
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        
+        form input, form button {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #FFC0CB;
+            border-radius: 10px;
+            box-sizing: border-box;
+            margin-bottom: 10px;
+        }
+        
+        form button {
+            background-color: #FF69B4;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        
+        form button:hover {
+            background-color: #FF1493;
+        }
+        
+        footer {
+            background-color: #FFC0CB;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        
+        .emoji {
+            font-size: 1.5em;
+            margin: 0 5px;
+        }
+        
+        .quiz-question {
+            margin-bottom: 20px;
+        }
+        
+        .game-button {
+            background-color: #FF69B4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1em;
+            margin: 10px;
+        }
+        
+        .game-button:hover {
+            background-color: #FF1493;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header untuk judul dan sambutan -->
+    <header>
+        <h1>🤰 Angka Kematian Ibu - Platform Edukasi 🤰</h1>
+        <p>Selamat datang! Platform ini membantu Anda belajar tentang kehamilan, memantau kesehatan, dan cegah risiko. ❤️</p>
+    </header>
+    
+    <!-- Navigasi untuk bagian utama, termasuk yang baru -->
+    <nav>
+        <a href="#edukasi">Edukasi Kehamilan</a>
+        <a href="#pemantauan">Pemantauan Kesehatan</a>
+        <a href="#peringatan">Peringatan Dini</a>
+        <a href="#pengertian">Pengertian Angka Kematian Ibu</a>
+        <a href="#quiz">Quiz Seru</a>
+        <a href="#games">Games Menyenangkan</a>
+    </nav>
+    
+    <!-- Main content dengan section-section -->
+    <main>
+        <section id="edukasi">
+            <h2>Edukasi Kehamilan ❤️</h2>
+            <p>Hai ibu hamil! 🤰 Di sini, Anda bisa belajar tentang hal-hal penting selama kehamilan untuk mengurangi angka kematian ibu. Misalnya:</p>
+            <ul>
+                <li>Periksa kesehatan secara rutin untuk menghindari komplikasi seperti preeklamsi. ⚠️</li>
+                <li>Makan makanan bergizi untuk janin sehat. 🍎</li>
+                <li>Istirahat cukup dan hindari stres. 😴</li>
+            </ul>
+            <p><em>Tips: Konsultasikan dengan dokter jika merasa tidak sehat. Dokter bisa membantu! 👩‍⚕️</em></p>
+        </section>
+        
+        <section id="pemantauan">
+            <h2>Pemantauan Kesehatan Ibu 📋</h2>
+            <p>Isi formulir di bawah untuk memantau kesehatan Anda. Ini membantu mendeteksi risiko dini! ❤️</p>
+            <form action="#" method="post">
+                <label for="nama">Nama Anda: 🤗</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+                
+                <label for="tekanan">Tekanan Darah (misal: 120/80): ⚠️</label>
+                <input type="text" id="tekanan" name="tekanan" placeholder="Masukkan tekanan darah">
+                
+                <label for="berat">Berat Badan (kg): ⚖️</label>
+                <input type="number" id="berat" name="berat" placeholder="Masukkan berat badan">
+                
+                <button type="submit">Kirim Data ❤️</button>
+            </form>
+            <p>Setelah mengirim, Anda bisa mendapatkan saran sederhana (catatan: ini hanya contoh, gunakan JavaScript untuk fungsi lengkap).</p>
+        </section>
+        
+        <section id="peringatan">
+            <h2>Peringatan Dini Resiko Komplikasi ⚠️</h2>
+            <p>Jika Anda mengalami gejala seperti sakit perut hebat atau pusing, segera hubungi dokter! Ini adalah peringatan dini untuk menghindari kematian ibu. 🤰 Berikut adalah penjelasan lebih detail tentang resiko komplikasi:</p>
+            <ul>
+                <li><strong>Preeklamsi:</strong> Tekanan darah tinggi yang bisa berbahaya. Gejala: Pembengkakan dan pandangan kabur. ❤️⚠️</li>
+                <li><strong>Infeksi:</strong> Seperti infeksi saluran kemih, yang bisa menimbulkan demam. Segera periksa jika ada tanda-tanda. 👩‍⚕️</li>
+                <li><strong>Pendarahan:</strong> Bisa terjadi sebelum atau setelah melahirkan. Hubungi dokter jika ada pendarahan tidak normal. 🤕</li>
+                <li><strong>Lainnya:</strong> Seperti anemia atau diabetes gestasional. Pantau secara rutin untuk cegah risiko. 🍎</li>
+            </ul>
+            <p><strong>Tip:</strong> Gunakan aplikasi ini untuk catat kesehatan harian. Jika ada gejala, jangan tunda konsultasi! 👩‍⚕️</p>
+        </section>
+        
+        <!-- Section baru untuk Pengertian Angka Kematian Ibu -->
+        <section id="pengertian">
+            <h2>Pengertian Angka Kematian Ibu 📖</h2>
+            <p>Angka Kematian Ibu (Maternal Mortality Rate) adalah jumlah kematian ibu per 100.000 kelahiran hidup, yang disebabkan oleh komplikasi kehamilan dan persalinan. 🤰 Ini mencakup kematian selama kehamilan, persalinan, atau dalam 42 hari setelah melahirkan. Angka ini penting untuk mengukur kesehatan reproduksi dan kualitas pelayanan kesehatan.</p>
+            <p>Beberapa penyebab utama: ❤️
+            <ul>
+                <li>Komplikasi seperti preeklamsi dan infeksi. ⚠️</li>
+                <li>Kekurangan akses ke pelayanan kesehatan. 👩‍⚕️</li>
+                <li>Faktor seperti gizi buruk atau kehamilan dini. 🍎</li>
+            </ul>
+            <p>Dengan memahami ini, kita bisa bersama-sama menurunkan angka kematian ibu melalui edukasi dan pencegahan. 🎉</p>
+        </section>
+        
+        <!-- Section Quiz yang sudah diperbarui menjadi 10 nomor -->
+        <section id="quiz">
+            <h2>Quiz Seru tentang Kehamilan! 🎉</h2>
+            <p>Yuk, tes pengetahuanmu tentang kehamilan dengan 10 pertanyaan ini! Pilih jawaban benar dan lihat skor kamu. 🤰❤️</p>
+            <form id="quizForm">
+                <div class="quiz-question">
+                    <p>1. Apa yang dimaksud dengan preeklamsi? ⚠️</p>
+                    <label><input type="radio" name="q1" value="a"> Komplikasi tekanan darah tinggi.</label><br>
+                    <label><input type="radio" name="q1" value="b"> Penyakit kulit.</label><br>
+                    <label><input type="radio" name="q1" value="c"> Infeksi ringan.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>2. Berapa kali sebaiknya ibu hamil kontrol ke dokter? 👩‍⚕️</p>
+                    <label><input type="radio" name="q2" value="a"> Setiap bulan sekali.</label><br>
+                    <label><input type="radio" name="q2" value="b"> Hanya sekali saja.</label><br>
+                    <label><input type="radio" name="q2" value="c"> Tidak perlu.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>3. Apa makanan penting selama kehamilan? 🍎</p>
+                    <label><input type="radio" name="q3" value="a"> Makanan bergizi seperti buah dan sayur.</label><br>
+                    <label><input type="radio" name="q3" value="b"> Makanan manis saja.</label><br>
+                    <label><input type="radio" name="q3" value="c"> Tidak ada yang penting.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>4. Apa resiko utama Angka Kematian Ibu? 📖</p>
+                    <label><input type="radio" name="q4" value="a"> Komplikasi persalinan.</label><br>
+                    <label><input type="radio" name="q4" value="b"> Kelelahan sehari-hari.</label><br>
+                    <label><input type="radio" name="q4" value="c"> Makan terlalu banyak.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>5. Bagaimana mencegah infeksi selama kehamilan? ⚠️</p>
+                    <label><input type="radio" name="q5" value="a"> Menjaga kebersihan dan vaksinasi.</label><br>
+                    <label><input type="radio" name="q5" value="b"> Tidak perlu pencegahan.</label><br>
+                    <label><input type="radio" name="q5" value="c"> Hanya minum obat.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>6. Apa gejala diabetes gestasional? 🍎</p>
+                    <label><input type="radio" name="q6" value="a"> Rasa haus berlebih dan sering buang air kecil.</label><br>
+                    <label><input type="radio" name="q6" value="b"> Tidak ada gejala.</label><br>
+                    <label><input type="radio" name="q6" value="c"> Sakit gigi.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>7. Berapa trimester dalam kehamilan? 🤰</p>
+                    <label><input type="radio" name="q7" value="a"> 3 trimester.</label><br>
+                    <label><input type="radio" name="q7" value="b"> 2 trimester.</label><br>
+                    <label><input type="radio" name="q7" value="c"> 1 trimester.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>8. Apa pentingnya istirahat selama kehamilan? 😴</p>
+                    <label><input type="radio" name="q8" value="a"> Mengurangi stres dan risiko komplikasi.</label><br>
+                    <label><input type="radio" name="q8" value="b"> Tidak terlalu penting.</label><br>
+                    <label><input type="radio" name="q8" value="c"> Hanya untuk tidur.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>9. Bagaimana mengatasi mual saat hamil? 🤢</p>
+                    <label><input type="radio" name="q9" value="a"> Makan kecil-kecilan dan minum air.</label><br>
+                    <label><input type="radio" name="q9" value="b"> Tidak perlu diatasi.</label><br>
+                    <label><input type="radio" name="q9" value="c"> Makan makanan pedas.</label>
+                </div>
+                <div class="quiz-question">
+                    <p>10. Apa yang harus dilakukan jika tekanan darah tinggi? ⚠️</p>
+                    <label><input type="radio" name="q10" value="a"> Konsultasi dokter segera.</label><br>
+                    <label><input type="radio" name="q10" value="b"> Abaikan saja.</label><br>
+                    <label><input type="radio" name="q10" value="c"> Olahraga berat.</label>
+                </div>
+                <button type="button" onclick="checkQuiz()">Submit Quiz! 🎊</button>
+            </form>
+            <p id="quizResult" style="color: #FF69B4; font-weight: bold;"></p>
+        </section>
+        
+        <!-- Section Games tetap sama -->
+        <section id="games">
+            <h2>Games Menyenangkan untuk Belajar! 🎮</h2>
+            <p>Mainkan game tebak angka sederhana ini! Tebak angka antara 1-10 terkait tips kesehatan. Jika benar, kamu menang! 😄🤰</p>
+            <p>Misalnya, tebak "berapa kali sehari ibu hamil perlu minum air?" (Jawaban: 8-10 kali). Sek
